@@ -1,15 +1,21 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
+title: Teaching
 nav: true
 nav_order: 6
-calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Computational Design and Fabrication
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Brown University** · Teaching Assistant (Spring 2026), Course Preparation TA (Fall 2026), Incoming Head TA (Spring 2027)
 
-{% include courses.liquid %}
+I developed an assignment in which students optimize 2D contours using score distillation sampling (SDS). I supported 24 undergraduates through office hours, grading, and feedback, and introduced a process to help students form final-project teams around shared interests. I’m working with Adriana Schulz on the Spring 2027 assignments.
+
+## Earlier teaching
+
+- **Drahmann Tutoring Center, Santa Clara University** · Peer Tutor, April 2017–March 2019. Tutored undergraduates in topics including linear algebra, data structures, and Newtonian mechanics.
+- **JavaScript for Blind People, Father Ray Foundation** · Co-instructor and Interpreter, July–November 2018. Co-taught a two-week course for 20 blind learners and developed tactile teaching materials.
+- **Data Science, Santa Clara University** · Teaching Assistant, April–June 2017.
+- **Bridge Mathematics, KMUTT** · Instructor, May–June 2016.
+- **GoGoBoard Workshop, Chiang Mai** · Assistant Instructor, January 2016.

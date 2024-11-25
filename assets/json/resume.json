@@ -1,221 +1,176 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Oras Phongpanangam",
+    "pronouns": "he/him",
     "image": "",
-    "email": "einstein@example.com",
-    "phone": "(912) 123-4567",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "panangam@gmail.com",
+    "url": "https://oras-p.com",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Providence",
+      "region": "RI",
+      "countryCode": "US"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "oras-phongpanangam",
+        "url": "https://linkedin.com/in/oras-phongpanangam"
+      }
+    ]
   },
-  "work": [
-    {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Princeton University, NJ",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity", "Description 2."]
-    },
-    {
-      "name": "California Institute of Technology",
-      "position": "Visiting Professor",
-      "location": "Pasadena, California, US",
-      "startDate": "1933-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": ["Description 1.", "Description 2."]
-    },
-    {
-      "name": "Kaiser Wilhelm Institute for Physics",
-      "position": "Director",
-      "location": "Berlin, Germany",
-      "startDate": "1917-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "Karl-Ferdinand University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Prague, Czechoslovakia",
-      "startDate": "1911-01-01",
-      "endDate": "1917-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "University of Zurich",
-      "position": "Associate Professor of Theoretical Physics",
-      "location": "Zurich, Switzerland",
-      "startDate": "1909-01-01",
-      "endDate": "1911-01-01",
-      "summary": "",
-      "highlights": []
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
-    }
-  ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
-      "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
+      "institution": "Brown University",
+      "location": "Providence, RI",
+      "url": "https://www.brown.edu/",
+      "area": "Computer Science",
+      "studyType": "Sc.M.",
+      "expectedGraduation": "May 2027",
+      "score": "4.00/4.00"
     },
     {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
-      "score": "",
-      "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
+      "institution": "Santa Clara University",
+      "location": "Santa Clara, CA",
+      "url": "https://www.scu.edu/",
+      "area": "Computer Science and Mathematics, with a Physics minor",
+      "studyType": "Two B.S. degrees",
+      "startDate": "2016-09",
+      "endDate": "2019-06",
+      "score": "3.71/4.00 · Magna Cum Laude in both degrees"
     }
   ],
-  "awards": [
+  "research": [
     {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "name": "Summer Geometry Initiative, MIT",
+      "position": "Fellow",
+      "url": "https://summergeometry.org/",
+      "startDate": "2026-07",
+      "endDate": "2026-08",
+      "highlights": [
+        "Worked on geometry processing projects, including parametric closing of Bézier curves. Continued work on anisotropic intrinsic triangulations and puzzle sculpture assembly after the fellowship."
+      ]
     },
     {
-      "title": "Max Planck Medal",
-      "date": "2029-01-01",
-      "awarder": "German Physical Society",
-      "summary": ""
+      "name": "Computational Design Group, Brown University",
+      "position": "Research Student",
+      "url": "https://www.brown.edu/",
+      "startDate": "2026-05",
+      "summary": "Advisor Adriana Schulz",
+      "highlights": [
+        "Model sewn darts as cone singularities in flat fabric for automatic garment tailoring.",
+        "Investigate intrinsic metric editing for garment pattern optimization."
+      ]
+    },
+    {
+      "name": "Brown Visual Computing, Brown University",
+      "position": "Research Student",
+      "url": "https://visual.cs.brown.edu/",
+      "startDate": "2025-09",
+      "summary": "Advisor Daniel Ritchie",
+      "highlights": [
+        "Implemented Steklov operator estimation from signed distance functions and rendered the corresponding figures in Blender.",
+        "Developed GPU-parallel walk-on-spheres schemes for unbounded exterior domains."
+      ]
+    },
+    {
+      "name": "Santa Clara University",
+      "position": "Research Assistant, Computational Geometry",
+      "url": "https://www.scu.edu/",
+      "startDate": "2017-09",
+      "endDate": "2019-05",
+      "summary": "Advisor Thomas Banchoff",
+      "highlights": ["Visualized projections of four-dimensional objects and co-developed a Unity VR tool for exploring them."]
+    },
+    {
+      "name": "Santa Clara University",
+      "position": "Research Assistant, Natural Language Processing",
+      "url": "https://www.scu.edu/",
+      "startDate": "2017-02",
+      "endDate": "2017-09",
+      "summary": "Advisor Sukanya Manna",
+      "highlights": ["Evaluated topic models on crisis-related tweets and co-authored a paper presented at IEEE IRC 2018."]
     }
   ],
-  "certificates": [
+  "work": [
     {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-location-dot"
+      "name": "Yannix",
+      "position": "VFX R&D Software Engineer",
+      "url": "https://www.yannix.com/",
+      "startDate": "2023-11",
+      "endDate": "2024-11",
+      "highlights": [
+        "Developed a Monte Carlo optical simulation of anamorphic and chromatic aberrations and aperture-dependent bokeh that became the basis of a new VFX service.",
+        "Improved match-moving and camera estimation using Bayesian inference and SIFT features."
+      ],
+      "img": "yannix-logo.png"
     },
     {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-tag"
+      "name": "Tesla",
+      "position": "Simulation Data Synthesis Engineer (Autopilot)",
+      "url": "https://tesla.com",
+      "startDate": "2021-10",
+      "endDate": "2022-06",
+      "highlights": [
+        "Built GPU-accelerated camera and lidar reprojection, point-cloud, and voxelization pipelines connecting Unreal Engine to PyTorch/CUDA training.",
+        "Refactored the dataset generation library around reusable scenarios. It became the team’s standard for generating datasets."
+      ],
+      "img": "tesla-logo.png"
     },
     {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-envelope"
+      "name": "unspun",
+      "position": "Computational Geometry and Machine Learning Engineer",
+      "url": "https://unspun.io",
+      "startDate": "2019-10",
+      "endDate": "2021-07",
+      "highlights": [
+        "Built a machine learning pipeline that converts 3D body scans into sewable jeans patterns, achieving 90% fit satisfaction on the first try.",
+        "Designed an energy-based optimization to enforce sewability constraints, and built a web interface that cut manual design time by 50%."
+      ],
+      "img": "unspun-logo.png"
     }
   ],
-  "publications": [
+  "teaching": [
     {
-      "name": "Zur Elektrodynamik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
-    },
-    {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
-    },
-    {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "Brown University",
+      "position": "Computational Design and Fabrication",
+      "url": "/teaching/",
+      "startDate": "2026-01",
+      "summary": "Teaching Assistant (Spring 2026) · Course Preparation TA (Fall 2026) · Incoming Head TA (Spring 2027)",
+      "highlights": ["Developed a score distillation sampling assignment and supported 24 undergraduates."]
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
+      "name": "Programming",
+      "icon": "fa-solid fa-code",
+      "keywords": ["C/C++", "Python", "CUDA", "JavaScript/TypeScript"]
+    },
+    {
+      "name": "Geometry and Scientific Computing",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Geometry Central", "libigl", "Eigen", "NVIDIA Warp", "PyTorch", "NumPy", "SciPy", "JAX"]
+    },
+    {
+      "name": "Visualization and Design",
+      "icon": "fa-solid fa-wrench",
+      "keywords": ["Polyscope", "Blender", "Onshape", "Fusion 360", "Unreal Engine", "Unity"]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
+      "language": "Thai",
+      "fluency": "Native",
       "icon": ""
     },
     {
       "language": "English",
       "fluency": "Fluent",
       "icon": ""
-    }
-  ],
-  "interests": [
-    {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
     },
     {
-      "name": "Professor Jane Smith",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01"
+      "language": "Japanese",
+      "fluency": "Intermediate",
+      "icon": ""
     }
   ]
 }
