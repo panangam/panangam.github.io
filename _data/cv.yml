@@ -3,33 +3,77 @@ cv:
   location: "Providence, RI"
   email: "panangam@gmail.com"
   website: "https://oras-p.com"
+  social_networks:
+    - network: LinkedIn
+      username: oras-phongpanangam
+  custom_connections:
+    - placeholder: he/him
+      url: null
+      fontawesome_icon: user
   sections:
     Education:
       - institution: "Brown University"
         location: "Providence, RI"
         url: "https://www.brown.edu/"
         area: "Computer Science"
-        studyType: "Sc.M."
-        date: "2027-05"
+        degree: "Sc.M."
+        date: "Expected May 2027"
+        img: brown.png
         highlights:
-          - "Expected May 2027"
           - "GPA: 4.00/4.00"
       - institution: "Santa Clara University"
         location: "Santa Clara, CA"
         url: "https://www.scu.edu/"
         area: "Computer Science and Mathematics, with a Physics minor"
-        studyType: "Two B.S. degrees"
+        degree: "Two B.S. degrees"
+        img: scu.jpg
         start_date: "2016-09"
         end_date: "2019-06"
         highlights:
           - "GPA: 3.71/4.00 · Magna Cum Laude in both degrees"
     Research:
-      - bullet: "**Fellow**, [Summer Geometry Initiative, MIT](https://summergeometry.org/) (2026-07 to 2026-08).\n\n- Worked on geometry processing projects, including parametric closing of Bézier curves. Continued work on anisotropic intrinsic triangulations and puzzle sculpture assembly after the fellowship."
-      - bullet: "**Research Student**, [Computational Design Group, Brown University](https://www.brown.edu/) (2026-05 to Present). Advisor Adriana Schulz.\n\n- Model sewn darts as cone singularities in flat fabric for automatic garment tailoring.\n- Investigate intrinsic metric editing for garment pattern optimization."
-      - bullet: "**Research Student**, [Brown Visual Computing, Brown University](https://visual.cs.brown.edu/) (2025-09 to Present). Advisor Daniel Ritchie.\n\n- Implemented Steklov operator estimation from signed distance functions and rendered the corresponding figures in Blender.\n- Developed GPU-parallel walk-on-spheres schemes for unbounded exterior domains."
-      - bullet: "**Research Assistant, Computational Geometry**, [Santa Clara University](https://www.scu.edu/) (2017-09 to 2019-05). Advisor Thomas Banchoff.\n\n- Visualized projections of four-dimensional objects and co-developed a Unity VR tool for exploring them."
-      - bullet: "**Research Assistant, Natural Language Processing**, [Santa Clara University](https://www.scu.edu/) (2017-02 to 2017-09). Advisor Sukanya Manna.\n\n- Evaluated topic models on crisis-related tweets and co-authored a paper presented at IEEE IRC 2018."
-    Experience:
+      - company: "Summer Geometry Initiative, MIT"
+        position: "Fellow"
+        url: "https://summergeometry.org/"
+        start_date: "2026-07"
+        end_date: "2026-08"
+        highlights:
+          - "Worked on geometry processing projects, including parametric closing of Bézier curves. Continued work on anisotropic intrinsic triangulations and puzzle sculpture assembly after the fellowship."
+      - company: "Computational Design Group, Brown University"
+        position: "Research Student"
+        url: "https://www.brown.edu/"
+        start_date: "2026-05"
+        end_date: present
+        summary: "Advisor Adriana Schulz."
+        highlights:
+          - "Model sewn darts as cone singularities in flat fabric for automatic garment tailoring."
+          - "Investigate intrinsic metric editing for garment pattern optimization."
+      - company: "Brown Visual Computing, Brown University"
+        position: "Research Student"
+        url: "https://visual.cs.brown.edu/"
+        start_date: "2025-09"
+        end_date: present
+        summary: "Advisor Daniel Ritchie."
+        highlights:
+          - "Implemented Steklov operator estimation from signed distance functions and rendered the corresponding figures in Blender."
+          - "Developed GPU-parallel walk-on-spheres schemes for unbounded exterior domains."
+      - company: "Santa Clara University"
+        position: "Research Assistant, Computational Geometry"
+        url: "https://www.scu.edu/"
+        start_date: "2017-09"
+        end_date: "2019-05"
+        summary: "Advisor Thomas Banchoff."
+        highlights:
+          - "Visualized projections of four-dimensional objects and co-developed a Unity VR tool for exploring them."
+      - company: "Santa Clara University"
+        position: "Research Assistant, Natural Language Processing"
+        url: "https://www.scu.edu/"
+        start_date: "2017-02"
+        end_date: "2017-09"
+        summary: "Advisor Sukanya Manna."
+        highlights:
+          - "Evaluated topic models on crisis-related tweets and co-authored a paper presented at IEEE IRC 2018."
+    Professional Experience:
       - company: "Yannix"
         position: "VFX R&D Software Engineer"
         url: "https://www.yannix.com/"
@@ -58,18 +102,25 @@ cv:
           - "Built a machine learning pipeline that converts 3D body scans into sewable jeans patterns, achieving 90% fit satisfaction on the first try."
           - "Designed an energy-based optimization to enforce sewability constraints, and built a web interface that cut manual design time by 50%."
     Teaching:
-      - bullet: "**Computational Design and Fabrication**, [Brown University](/teaching/) (2026-01 to Present). Teaching Assistant (Spring 2026) · Course Preparation TA (Fall 2026) · Incoming Head TA (Spring 2027).\n\n- Developed a score distillation sampling assignment and supported 24 undergraduates."
+      - company: "Brown University"
+        position: "Computational Design and Fabrication"
+        url: "/teaching/"
+        start_date: "2026-01"
+        end_date: present
+        summary: "Teaching Assistant (Spring 2026) · Course Preparation TA (Fall 2026) · Incoming Head TA (Spring 2027)."
+        highlights:
+          - "Developed a score distillation sampling assignment and supported 24 undergraduates."
     Skills:
-      - name: "Programming"
-        keywords: "C/C++, Python, CUDA, JavaScript/TypeScript"
-      - name: "Geometry and Scientific Computing"
-        keywords: "Geometry Central, libigl, Eigen, NVIDIA Warp, PyTorch, NumPy, SciPy, JAX"
-      - name: "Visualization and Design"
-        keywords: "Polyscope, Blender, Onshape, Fusion 360, Unreal Engine, Unity"
+      - label: "Programming"
+        details: "C/C++, Python, CUDA, JavaScript/TypeScript"
+      - label: "Geometry and Scientific Computing"
+        details: "Geometry Central, libigl, Eigen, NVIDIA Warp, PyTorch, NumPy, SciPy, JAX"
+      - label: "Visualization and Design"
+        details: "Polyscope, Blender, Onshape, Fusion 360, Unreal Engine, Unity"
     Languages:
-      - name: "Thai"
-        summary: "Native"
-      - name: "English"
-        summary: "Fluent"
-      - name: "Japanese"
-        summary: "Intermediate"
+      - label: "Thai"
+        details: "Native"
+      - label: "English"
+        details: "Fluent"
+      - label: "Japanese"
+        details: "Intermediate"

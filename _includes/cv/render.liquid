@@ -1,0 +1,75 @@
+{% assign cv = site.data.cv.cv %}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">
+      {{ page.title }}
+      {% if page.cv_pdf %}
+        <a
+          href="{{ page.cv_pdf | relative_url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="float-right"
+          aria-label="Download CV (PDF)"
+        >
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+        </a>
+      {% endif %}
+    </h1>
+    {% if page.description %}
+      <p class="post-description">{{ page.description }}</p>
+    {% endif %}
+  </header>
+
+  <article>
+    <div class="cv">
+      {% for section in cv.sections %}
+        {% assign title = section[0] %}
+        {% assign entries = section[1] %}
+        {% assign first_entry = entries.first %}
+        {% assign anchor = title | slugify %}
+        {% if title == 'Professional Experience' %}
+          {% assign anchor = 'experience' %}
+        {% endif %}
+
+        <a class="anchor" id="{{ anchor }}"></a>
+        <div class="card mt-3 p-3">
+          <h3 class="card-title font-weight-medium">{{ title }}</h3>
+          {% if first_entry.company or first_entry.institution %}
+            {% include cv/timeline.liquid entries=entries %}
+          {% elsif first_entry.label %}
+            <ul class="card-text list-group list-group-flush">
+              {% for entry in entries %}
+                <li class="list-group-item">
+                  <strong>{{ entry.label }}</strong>
+                  <div>{{ entry.details }}</div>
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      {% endfor %}
+
+      <div class="card mt-3 p-3">
+        <h3 class="card-title font-weight-medium">Contact Information</h3>
+        <table class="table table-cv table-sm table-borderless">
+          <tbody>
+            <tr>
+              <th scope="row">Name</th>
+              <td>{{ cv.name }}</td>
+            </tr>
+            <tr>
+              <th scope="row">Email</th>
+              <td>{{ cv.email }}</td>
+            </tr>
+            <tr>
+              <th scope="row">Website</th>
+              <td>
+                <a href="{{ cv.website }}">{{ cv.website }}</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </article>
+</div>
